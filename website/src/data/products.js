@@ -1,0 +1,38 @@
+export const products = [
+  {
+    id: 'vaultverify',
+    name: 'VaultVerify',
+    category: 'Credential Infrastructure',
+    description: 'A secure verification layer for certificates, credentials, and skill proof across education and hiring ecosystems.',
+    benefit: 'Faster trust checks for employers and institutions.',
+    accent: 'from-cyan-500 via-sky-500 to-blue-600',
+    icon: 'ShieldCheck',
+  },
+  {
+    id: 'vaultcareer',
+    name: 'VaultCareer',
+    category: 'Career Intelligence',
+    description: 'Career guidance and student intelligence platform that helps learners map their next move with clarity.',
+    benefit: 'Smarter career planning driven by real progress data.',
+    accent: 'from-violet-500 via-fuchsia-500 to-pink-600',
+    icon: 'BriefcaseBusiness',
+  },
+  {
+    id: 'vaulthire',
+    name: 'VaultHire',
+    category: 'Hiring Operations',
+    description: 'Internship and recruitment management workflows for teams that want to move faster and hire better.',
+    benefit: 'A smoother funnel from candidate discovery to conversion.',
+    accent: 'from-emerald-500 via-teal-500 to-cyan-600',
+    icon: 'Users',
+  },
+  {
+    id: 'vaultlabs',
+    name: 'VaultLabs',
+    category: 'Experiments & Prototyping',
+    description: 'A collaborative sandbox for building, testing, and shipping product experiments and internal tech prototypes.',
+    benefit: 'Turn ideas into validated early products quickly.',
+    accent: 'from-amber-500 via-orange-500 to-rose-500',
+    icon: 'FlaskConical',
+  },
+];

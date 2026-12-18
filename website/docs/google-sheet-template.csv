@@ -1,0 +1,6 @@
+id,title,type,department,location,workMode,experience,duration,skills,description,deadline,applyLink,status
+1,Web Developer,Internship,Development,Remote,Remote,Beginner,2 Months,"HTML,CSS,JavaScript","Build responsive web applications and collaborate on real products.",2026-12-30,https://example.com/apply,Active
+2,Python Developer,Job,Engineering,Remote,Remote,1+ Years,Full Time,"Python,Django,REST APIs","Build backend applications and ship production-ready features.",2026-12-20,https://example.com/apply,Active
+3,Java Developer,Internship,Development,Indore,Hybrid,Beginner,3 Months,"Java,Spring Boot,SQL","Work on backend systems and troubleshoot real-world application issues.",2026-11-30,https://example.com/apply,Closed
+4,UI/UX Designer,Job,Design,Delhi,Hybrid,1+ Years,Full Time,"Figma,User Research,Prototyping","Create polished experiences for student and product-oriented learning journeys.",2026-12-10,https://example.com/apply,Active
+5,Marketing Intern,Internship,Marketing,Mumbai,On-site,Beginner,2 Months,"Content Strategy,SEO,Social Media","Support community engagement and marketing campaigns for learning programs.",2026-12-15,https://example.com/apply,Active
